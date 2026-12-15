@@ -21,4 +21,4 @@ The first prototype will focus on one command at a time, with on-device speech r
 
 ## Project status
 
-The project is in the design stage. There’s no installable build yet. Read the [architecture proposal](https://github.com/kar1hk/opensteer/blob/feature/ARCHITECTURE.md) for the planned interaction, permissions, and privacy choices.
+The project is in the design stage. There’s no installable build yet.
